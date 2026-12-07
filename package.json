@@ -1,0 +1,27 @@
+{
+  "name": "@flowhawk/react-native",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Flowhawk for React Native: Sentry's React Native SDK pointed at Flowhawk, sampling each screen at its business flow's rate from remote config, with setFlow for flows a screen name can't tell",
+  "homepage": "https://flowhawk.dev/docs/sending-data",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "sideEffects": false,
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "test": "node --import tsx --test src/*.test.ts",
+    "e2e": "node --import tsx e2e/record.ts"
+  },
+  "peerDependencies": {
+    "@sentry/react-native": ">=6"
+  },
+  "peerDependenciesMeta": {
+    "@sentry/react-native": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@sentry/browser": "10.77.1"
+  }
+}
